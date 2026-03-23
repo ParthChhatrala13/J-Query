@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EVENTS</title>
+    <script src="https://code.jquery.com/jquery-3.6.3.js"
+        integrity="sha256-nQLuAZGRRcILA+6dMBOvcRh5Pe310sBpanc6+QBmyVM=" crossorigin="anonymous">
+        </script>
+</head>
+
+<body>
+    <button class="btn-1"> Click Me </button>
+    <button class="btn-2">  Double Click </button>
+    <button class="btn-3">  Mouse Enter </button>
+    <button class="btn-4">  Mouse Leave </button><br><br><br>
+    <button class="btn-5">  HIDE </button>
+    <button class="btn-6">  SHOW </button>
+    <P class="P01"> PARTH CHHATRALA </P>
+
+    <input type="text" class="p1" placeholder="Keypress"><br><br><br>
+    <input type="text" class="p2" placeholder="Keydown"><br><br><br>
+    <input type="text" class="p3" placeholder="Keyup">
+
+    <script>
+
+        //   Mouse Event
+
+        // one click event
+        $(".btn-1").click(function(){
+            $(".btn-1").css("background-color","red");
+            $(".btn-1").css("font-size","20px");
+        })
+
+        // double click event
+        $(".btn-2").dblclick(function(){
+            $(".btn-2").css("background-color","green");
+            $(".btn-2").css("font-size","40px");
+        })
+
+        // Mouseenter
+        $(".btn-3").mouseenter(function(){
+            $(".btn-3").css("background-color","yellow");
+            $(".btn-3").css("font-size","60px");
+        })
+
+         // Mouseleave
+         $(".btn-4").mouseleave(function(){
+            $(".btn-4").css("background-color","green");
+            $(".btn-4").css("font-size","80px");
+        })
+
+        // KeyBoard Event
+
+         // keypress
+         $(".p1").keypress(function(){
+            $(".p1").css("background-color","green");
+            $(".p1").css("font-size","80px");
+        })
+
+         // keydown
+         $(".p2").keydown(function(){
+            $(".p2").css("background-color","yellow");
+            $(".p2").css("font-size","80px");
+            
+        })
+
+         // keyup
+         $(".p3").keyup(function(){
+            $(".p3").css("background-color","black");
+            $(".p3").css("font-size","80px");
+            $(".p3").css("color","white");
+        })
+
+
+        // HIDE & SHOW
+
+        // HIDE
+         $(".btn-5").click(function(){
+            $(".btn-5").css("background-color","red");
+            $(".btn-5").css("font-size","20px");
+            $(".P01").hide();
+        })
+
+        // SHOW
+         $(".btn-6").click(function(){
+            $(".btn-6").css("background-color","red");
+            $(".btn-6").css("font-size","20px");
+            $(".P01").show();
+        })
+        
+    </script>
+</body>
+
+</html>

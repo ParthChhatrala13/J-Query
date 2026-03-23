@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PR-01</title>
+    <script src="https://code.jquery.com/jquery-3.6.3.js"
+        integrity="sha256-nQLuAZGRRcILA+6dMBOvcRh5Pe310sBpanc6+QBmyVM=" crossorigin="anonymous">
+        </script>
+        <style>
+            .btn-radious {
+                border: 2px solid red;
+                border-radius: 10px;
+                background-color: black;
+                color: white;
+            }
+            .add {
+                font-size: 20px;
+                color: rgb(233, 9, 132);
+            }
+        </style>
+</head>
+
+<body>
+
+    <!-- welcome MASSAGE -->
+    <button class="btn"> Click </button><br><br><br>
+
+    <!-- background colour -->
+    <input type="text" class="p1" placeholder="Click"><br><br><br>
+    <input type="text" class="p2" placeholder="Click"><br><br><br>
+    <input type="text" class="p3" placeholder="Click"><br><br><br>
+
+    <!-- ADD & REMOVE -->
+    <input type="button" class="btn4" value="ADD">
+    <input type="button" class="btn5" value="REMOVE"><br><br><br>
+
+    <!-- TOGGLE BTN -->
+    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Possimus suscipit doloribus itaque enim dolorum
+        impedit iusto quae deleniti temporibus explicabo quam dolor voluptatum, corrupti consequuntur eveniet
+        architecto porro ullam debitis.</p>
+        
+        <input type="button" class="btn1" value="Toggle btn"><br><br><br>
+
+        <!-- HIDE & SHOW -->
+        <button class="btn-2">  HIDE </button>
+        <button class="btn-3">  SHOW </button>
+
+    <script>
+
+        // welcome message
+        $(".btn").click(function(){
+            alert("welcome...");
+        })
+
+        // background colour
+        $(".p1").click(function(){
+            $(this).css("background-color","yellow");
+
+        })
+        $(".p2").click(function(){
+            $(this).css("background-color","yellow");
+
+        })
+        $(".p3").click(function(){
+            $(this).css("background-color","yellow");
+
+        })
+
+        // ADD CLASS
+        $(".btn4").click(function () {
+            $(this).addClass('btn-radious');
+            $("p").addClass('add');
+        });
+
+        // REMOVE CLASS
+        $(".btn5").click(function () {
+            $(this).addClass('btn-radious');
+            $("P").removeClass('add');
+        });
+
+
+        // Toggle button
+        $(".btn1").click(function () {
+            $(this).toggleClass('btn-radious');
+            $("P").toggleClass('add');
+        });
+
+        
+        // HIDE & SHOW
+
+        // HIDE
+        $(".btn-2").dblclick(function(){
+            $(this).addClass('btn-radious');
+            $("P").hide();
+        })
+
+        // SHOW
+         $(".btn-3").dblclick(function(){
+            $(this).addClass('btn-radious');
+            $("P").show();
+        })
+        
+        
+
+        
+    </script>
+</body>
+
+</html>

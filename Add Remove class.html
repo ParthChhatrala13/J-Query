@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Class</title>
+    <script src="https://code.jquery.com/jquery-3.6.3.js"
+        integrity="sha256-nQLuAZGRRcILA+6dMBOvcRh5Pe310sBpanc6+QBmyVM=" crossorigin="anonymous">
+    </script>
+
+    <style>
+        .btn-radious {
+            border-radius: 2px solid red;
+            border-radius: 10px;
+            background-color: black;
+            color: white;
+        }
+        .add {
+            font-size: 20px;
+            color: rgb(233, 9, 132);
+        }
+    </style>
+</head>
+
+<body>
+
+    <input type="button" class="btn0" value="Radious">
+
+    <div>
+
+       
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Possimus suscipit doloribus itaque enim dolorum
+            impedit iusto quae deleniti temporibus explicabo quam dolor voluptatum, corrupti consequuntur eveniet
+            architecto porro ullam debitis.</p>
+
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Possimus suscipit doloribus itaque enim dolorum
+            impedit iusto quae deleniti temporibus explicabo quam dolor voluptatum, corrupti consequuntur eveniet
+            architecto porro ullam debitis.</p>
+
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Possimus suscipit doloribus itaque enim dolorum
+            impedit iusto quae deleniti temporibus explicabo quam dolor voluptatum, corrupti consequuntur eveniet
+            architecto porro ullam debitis.</p>
+
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Possimus suscipit doloribus itaque enim dolorum
+            impedit iusto quae deleniti temporibus explicabo quam dolor voluptatum, corrupti consequuntur eveniet
+            architecto porro ullam debitis.</p>
+
+        <h1> HELLO WORLD </h1>
+
+        <div class="div1" style="width: 80px; height: 80px; display: none; background-color: blueviolet;"></div><br><br><br>
+        <input type="button" class="btn1" value="Add Class">
+        <input type="button" class="btn2" value="Remove Class">
+        <input type="button" class="btn3" value="Toggle Class">
+
+        <input type="button" class="btn4" value="Slide Up">
+        <input type="button" class="btn5" value="Slide Down">
+        <input type="button" class="btn6" value="Slide Toggle">
+
+        <input type="button" class="btn7" value="Fade In">
+        <input type="button" class="btn8" value="Fade Out">
+        <input type="button" class="btn9" value="Fade Toggle">
+        <input type="button" class="btn10"value="Fade To">
+    </div>
+    <script>
+
+        // ADD CLASS BTN-RADIOUS
+        $(".btn0").click(function () {
+            $(this).addClass('btn-radious');
+            $("p").addClass('add');
+        });
+
+        // ADD CLASS NTH CHILD
+        $(".btn1").click(function () {
+            $(this).addClass('btn-radious');
+            $("p:nth-child(3)").addClass('add');
+        });
+
+        // ADD CLASS BTN REMOVE
+        $(".btn2").click(function () {
+            $(this).removeClass('btn-radious');
+            $("P").removeClass('add');
+        });
+
+        // ADD CLASS TOGGLE
+        $(".btn3").click(function () {
+            $(this).toggleClass('btn-radious');
+            $("P").toggleClass('add');
+        });
+
+        // SLIDE UP
+        $(".btn4").click(function () {
+            $(this).addClass('btn-radious');
+            $("p").slideUp(3000);  //fast slow milliseconds
+        });
+
+        // SLIDE DOWN
+        $(".btn5").click(function () {
+            $(this).addClass('btn-radious');
+             $("p").slideDown(3000);  //fast slow milliseconds
+        });
+
+        // SLIDE TOGGLE
+        $(".btn6").click(function () {
+            $(this).addClass('btn-radious');
+            $("p").slideToggle(3000);  //fast slow milliseconds
+        });
+
+        // FADE IN
+        $(".btn7").click(function () {
+            $(this).addClass('btn-radious');
+            $(".div1").fadeIn(3000);  //fast slow milliseconds
+        });
+
+         // FADE OUT
+         $(".btn8").click(function () {
+            $(this).addClass('btn-radious');
+            $(".div1").fadeOut(3000);  //fast slow milliseconds
+        });
+
+        // FADE TOGGLE
+         $(".btn9").click(function () {
+            $(this).addClass('btn-radious');
+            $(".div1").fadeToggle(3000);  //fast slow milliseconds
+        });
+
+        // FADE TO
+         $(".btn10").click(function () {
+            $(this).addClass('btn-radious');
+            $(".div1").fadeTo(3000,0.25);  //fast slow milliseconds
+        });
+
+        
+
+    </script>
+</body>
+
+</html>

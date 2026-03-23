@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Counter Plugin</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://code.jquery.com/jquery-3.6.3.js"
+        integrity="sha256-nQLuAZGRRcILA+6dMBOvcRh5Pe310sBpanc6+QBmyVM=" crossorigin="anonymous">
+        </script>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            margin: 0;
+            padding: 100px;
+            background: #011f42;
+        }
+
+        .display-flex {
+            display: flex;
+            justify-content: space-between;
+        }
+
+        .CounterRowOne {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            font-weight: 500;
+            margin-bottom: 50px;
+            font-size: 50px;
+        }
+
+        .CounterRowOne .counter {
+            display: inline-block;
+            width: 160px;
+            height: 160px;
+            background: radial-gradient(#ff6600 50%, #3b3b3b 100%);
+
+            color: #ffffff;
+            border-radius: 50%;
+            -webkit-border-radius: 50%;
+            -moz-border-radius: 50%;
+            -ms-border-radius: 50%;
+            -o-border-radius: 50%;
+            text-align: center;
+            line-height: 160px;
+        }
+
+        .CounterRowTwo {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            font-weight: 500;
+            margin-bottom: 50px;
+            font-size: 80px;
+
+        }
+
+        .CounterRowTwo .counter {
+            background: linear-gradient(to right top, #ff0000 40%, #0e9fff 80%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            display: inline-block;
+            width: 160px;
+            height: 160px;
+            text-align: center;
+            line-height: 160px;
+
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="CounterRowOne display-flex">
+        <div><span class="counter" data-speed="2000">50</span></div>
+        <div><span class="counter" data-speed="2000">185</span></div>
+        <div><span class="counter" data-speed="2000">258</span></div>
+        <div><span class="counter" data-speed="2000">135</span></div>
+    </div>
+
+    <div class="CounterRowTwo display-flex">
+        <div><span class="counter" data-speed="2000">150</span></div>
+        <div><span class="counter" data-speed="2000">385</span></div>
+        <div><span class="counter" data-speed="2000">58</span></div>
+        <div><span class="counter" data-speed="2000">135</span></div>
+    </div>
+
+
+    <script src="script.js"></script>
+    <script>
+        let getNumber = document.querySelectorAll('.counter')
+        let arr = Array.from(getNumber)
+
+
+        arr.map((Counteritem) => {
+
+            let count = Counteritem.innerHTML
+            Counteritem.innerHTML = ''
+
+            let counter = 0;
+
+            function countStart() {
+                Counteritem.innerHTML = counter++
+
+                if (counter > count) {
+                    clearInterval(stop)
+                }
+            }
+
+            let stop = setInterval(() => {
+                countStart()
+            }, Counteritem.dataset.speed / count);
+
+        })
+    </script>
+</body>
+
+</html>
